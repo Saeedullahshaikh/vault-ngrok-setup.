@@ -2,7 +2,6 @@
 set -euo pipefail
 
 # vault-ngrok-setup.sh
-# Description: Install Vault (dev mode) and ngrok in Google Cloud Shell,
 # Usage:
 # Without ngrok: ./vault-ngrok-setup.sh
 # With ngrok token in env: NGROK_AUTHTOKEN=yourtoken ./vault-ngrok-setup.sh
